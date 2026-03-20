@@ -72,12 +72,102 @@
             heading: ['Manrope', 'sans-serif'],
             body: ['Inter', 'sans-serif'],
           },
+          keyframes: {
+            'particle-float': {
+              '0%': { transform: 'translateY(100vh) rotate(0deg)', opacity: '0' },
+              '10%': { opacity: '0.3' },
+              '90%': { opacity: '0.3' },
+              '100%': { transform: 'translateY(-100px) rotate(720deg)', opacity: '0' }
+            },
+            'badge-float': {
+              '0%, 100%': { transform: 'translateY(0px)' },
+              '50%': { transform: 'translateY(-12px)' }
+            },
+            'glow-pulse': {
+              '0%, 100%': { boxShadow: '0 4px 15px rgba(163, 166, 255, 0.25)' },
+              '50%': { boxShadow: '0 4px 30px rgba(163, 166, 255, 0.45)' }
+            },
+            'stripe-move': {
+              '0%': { backgroundPosition: '0% 0%' },
+              '100%': { backgroundPosition: '200% 0%' }
+            }
+          },
+          animation: {
+            'particle-float': 'particle-float linear infinite',
+            'badge-float': 'badge-float 6s ease-in-out infinite',
+            'glow-pulse': 'glow-pulse 2s ease-in-out infinite',
+            'stripe-move': 'stripe-move 3s linear infinite'
+          }
         },
       },
     }
   </script>
+  <style type="text/tailwindcss">
+    @layer base {
+      html { scroll-behavior: smooth; }
+      ::-webkit-scrollbar { width: 8px; }
+      ::-webkit-scrollbar-track { background: #060e20; }
+      ::-webkit-scrollbar-thumb { background: rgba(163, 166, 255, 0.2); border-radius: 4px; }
+      ::-webkit-scrollbar-thumb:hover { background: rgba(163, 166, 255, 0.4); }
+      @media (prefers-reduced-motion: reduce) {
+        *, *::before, *::after {
+          animation-duration: 0.01ms !important;
+          animation-iteration-count: 1 !important;
+          transition-duration: 0.01ms !important;
+        }
+      }
+    }
+    @layer utilities {
+      .text-accent {
+        @apply bg-clip-text text-transparent bg-gradient-to-r from-accent-indigo to-accent-purple;
+      }
+      /* --- Header & Nav --- */
+      .header.scrolled { @apply shadow-[0_4px_30px_rgba(163,166,255,0.08)] bg-[rgba(25,37,64,0.8)] !border-transparent; }
+      .burger span { @apply block w-6 h-[2px] bg-[#f0f0f5] transition-all duration-300 rounded-sm; }
+      .burger.open span:nth-child(1) { @apply rotate-45 translate-x-[5px] translate-y-[5px]; }
+      .burger.open span:nth-child(2) { @apply opacity-0; }
+      .burger.open span:nth-child(3) { @apply -rotate-45 translate-x-[5px] -translate-y-[5px]; }
+      .nav.open { @apply !flex fixed inset-0 w-screen h-[100dvh] bg-[#060e20] flex-col items-center justify-center gap-3 z-[9999] overflow-y-auto; }
+      .nav.open a { @apply !text-xl !text-white/70 px-6 py-3 rounded-xl transition-all duration-200 text-center; }
+      .nav.open a:hover { @apply !text-white bg-[rgba(163,166,255,0.1)]; }
+      .nav.open a:last-child { @apply mt-4 !text-base; }
+      .burger { @apply !z-[10000]; }
+
+      /* --- Animations --- */
+      .fade-in { @apply opacity-0 translate-y-[30px] transition-all duration-700 ease-out; }
+      .fade-in.visible { @apply opacity-100 translate-y-0; }
+      .fade-in-delay-1 { transition-delay: 0.1s; }
+      .fade-in-delay-2 { transition-delay: 0.2s; }
+      .fade-in-delay-3 { transition-delay: 0.3s; }
+      .fade-in-delay-4 { transition-delay: 0.4s; }
+      .slide-in-left { @apply opacity-0 -translate-x-[40px] transition-all duration-700 ease-out; }
+      .slide-in-left.visible { @apply opacity-100 translate-x-0; }
+      .slide-in-right { @apply opacity-0 translate-x-[40px] transition-all duration-700 ease-out; }
+      .slide-in-right.visible { @apply opacity-100 translate-x-0; }
+      .scale-in { @apply opacity-0 scale-90 transition-all duration-700 ease-out; }
+      .scale-in.visible { @apply opacity-100 scale-100; }
+      .gradient-stripe { @apply h-[4px] bg-gradient-to-r from-accent-indigo via-accent-purple to-accent-indigo bg-[length:200%_100%] animate-stripe-move; }
+      .form-success { @apply hidden flex-col items-center justify-center opacity-0 translate-y-[20px] transition-all duration-500 ease-out text-center h-full; }
+      .form-success.visible { @apply opacity-100 translate-y-0; }
+      .success-icon { @apply w-16 h-16 rounded-full bg-accent-indigo/20 flex items-center justify-center text-accent-indigo mb-4 mx-auto; }
+      .success-icon svg { @apply w-8 h-8; }
+      
+      /* --- Calculator Additions --- */
+      .calc-slider {
+        @apply appearance-none w-full h-[6px] rounded-[3px] bg-[rgba(163,166,255,0.15)] outline-none;
+      }
+      .calc-slider::-webkit-slider-thumb {
+        @apply appearance-none w-[22px] h-[22px] rounded-full bg-gradient-to-br from-accent-indigo to-accent-purple cursor-pointer shadow-[0_2px_8px_rgba(163,166,255,0.3)];
+      }
+      .calc-slider::-moz-range-thumb {
+        @apply w-[22px] h-[22px] rounded-full bg-[#a3a6ff] cursor-pointer border-none;
+      }
+      .calc-line-value.zero {
+        @apply text-white/30;
+      }
+    }
+  </style>
   <link rel="preload" href="js/main.js" as="script">
-  <link rel="stylesheet" href="css/custom.css">
 </head>
 <body class="bg-dark-bg font-body text-white/80 antialiased">
 
@@ -120,7 +210,7 @@
               <h3 class="font-heading text-sm font-bold text-white">Приёмка и хранение</h3>
               <p class="text-xs text-white/50 mt-0.5">Приёмка, проверка, размещение на складе</p>
             </div>
-            <div class="calc-toggle active" onclick="event.stopPropagation();toggleService(this,'storage')"></div>
+            <button type="button" class="group active relative inline-flex h-[26px] w-[48px] shrink-0 cursor-pointer rounded-full transition-colors duration-200 ease-in-out bg-[rgba(163,166,255,0.15)] [&.active]:bg-gradient-to-br [&.active]:from-accent-indigo [&.active]:to-accent-purple [&.active]:shadow-[0_2px_8px_rgba(163,166,255,0.3)] focus:outline-none border-none" role="switch" onclick="event.stopPropagation();toggleService(this,'storage')"><span class="pointer-events-none inline-block h-[20px] w-[20px] mt-[3px] ml-[3px] transform rounded-full bg-white shadow-[0_1px_4px_rgba(0,0,0,0.3)] ring-0 transition-transform duration-200 ease-in-out translate-x-0 group-[.active]:translate-x-[22px]"></span></button>
           </div>
           <div class="calc-section-body">
             <div class="calc-slider-row px-5 py-3 border-t border-white/5">
@@ -158,7 +248,7 @@
               <h3 class="font-heading text-sm font-bold text-white">Упаковка и маркировка</h3>
               <p class="text-xs text-white/50 mt-0.5">Сборка заказов, упаковка, этикетки</p>
             </div>
-            <div class="calc-toggle active" onclick="event.stopPropagation();toggleService(this,'packing')"></div>
+            <button type="button" class="group active relative inline-flex h-[26px] w-[48px] shrink-0 cursor-pointer rounded-full transition-colors duration-200 ease-in-out bg-[rgba(163,166,255,0.15)] [&.active]:bg-gradient-to-br [&.active]:from-accent-indigo [&.active]:to-accent-purple [&.active]:shadow-[0_2px_8px_rgba(163,166,255,0.3)] focus:outline-none border-none" role="switch" onclick="event.stopPropagation();toggleService(this,'packing')"><span class="pointer-events-none inline-block h-[20px] w-[20px] mt-[3px] ml-[3px] transform rounded-full bg-white shadow-[0_1px_4px_rgba(0,0,0,0.3)] ring-0 transition-transform duration-200 ease-in-out translate-x-0 group-[.active]:translate-x-[22px]"></span></button>
           </div>
           <div class="calc-section-body">
             <div class="calc-slider-row px-5 py-3 border-t border-white/5">
@@ -189,9 +279,9 @@
               <h3 class="font-heading text-sm font-bold text-white">Честный знак</h3>
               <p class="text-xs text-white/50 mt-0.5">Маркировка, перемаркировка, работа с кодами</p>
             </div>
-            <div class="calc-toggle" onclick="event.stopPropagation();toggleService(this,'chestnyznak')"></div>
+            <button type="button" class="group relative inline-flex h-[26px] w-[48px] shrink-0 cursor-pointer rounded-full transition-colors duration-200 ease-in-out bg-[rgba(163,166,255,0.15)] [&.active]:bg-gradient-to-br [&.active]:from-accent-indigo [&.active]:to-accent-purple [&.active]:shadow-[0_2px_8px_rgba(163,166,255,0.3)] focus:outline-none border-none" role="switch" onclick="event.stopPropagation();toggleService(this,'chestnyznak')"><span class="pointer-events-none inline-block h-[20px] w-[20px] mt-[3px] ml-[3px] transform rounded-full bg-white shadow-[0_1px_4px_rgba(0,0,0,0.3)] ring-0 transition-transform duration-200 ease-in-out translate-x-0 group-[.active]:translate-x-[22px]"></span></button>
           </div>
-          <div class="calc-section-body">
+          <div class="calc-section-body hidden">
             <div class="calc-row flex justify-between items-start px-5 py-3 border-t border-white/5">
               <div class="calc-row-label text-sm text-white/70">Нанесение кода маркировки<span class="block text-xs text-white/40 mt-0.5">Печать DataMatrix, наклейка на товар</span></div>
               <div class="calc-row-price text-sm font-semibold text-white shrink-0">12 &#8381;/шт</div>
@@ -213,9 +303,9 @@
               <h3 class="font-heading text-sm font-bold text-white">Обработка возвратов</h3>
               <p class="text-xs text-white/50 mt-0.5">Приём, проверка, возврат в оборот</p>
             </div>
-            <div class="calc-toggle" onclick="event.stopPropagation();toggleService(this,'returns')"></div>
+            <button type="button" class="group relative inline-flex h-[26px] w-[48px] shrink-0 cursor-pointer rounded-full transition-colors duration-200 ease-in-out bg-[rgba(163,166,255,0.15)] [&.active]:bg-gradient-to-br [&.active]:from-accent-indigo [&.active]:to-accent-purple [&.active]:shadow-[0_2px_8px_rgba(163,166,255,0.3)] focus:outline-none border-none" role="switch" onclick="event.stopPropagation();toggleService(this,'returns')"><span class="pointer-events-none inline-block h-[20px] w-[20px] mt-[3px] ml-[3px] transform rounded-full bg-white shadow-[0_1px_4px_rgba(0,0,0,0.3)] ring-0 transition-transform duration-200 ease-in-out translate-x-0 group-[.active]:translate-x-[22px]"></span></button>
           </div>
-          <div class="calc-section-body">
+          <div class="calc-section-body hidden">
             <div class="calc-slider-row px-5 py-3 border-t border-white/5">
               <div class="calc-slider-head flex justify-between items-center mb-2">
                 <label class="text-sm text-white/70">Процент возвратов</label>
@@ -244,9 +334,9 @@
               <h3 class="font-heading text-sm font-bold text-white">Доставка на склад маркетплейса</h3>
               <p class="text-xs text-white/50 mt-0.5">Формирование поставки, доставка до РЦ</p>
             </div>
-            <div class="calc-toggle" onclick="event.stopPropagation();toggleService(this,'delivery')"></div>
+            <button type="button" class="group relative inline-flex h-[26px] w-[48px] shrink-0 cursor-pointer rounded-full transition-colors duration-200 ease-in-out bg-[rgba(163,166,255,0.15)] [&.active]:bg-gradient-to-br [&.active]:from-accent-indigo [&.active]:to-accent-purple [&.active]:shadow-[0_2px_8px_rgba(163,166,255,0.3)] focus:outline-none border-none" role="switch" onclick="event.stopPropagation();toggleService(this,'delivery')"><span class="pointer-events-none inline-block h-[20px] w-[20px] mt-[3px] ml-[3px] transform rounded-full bg-white shadow-[0_1px_4px_rgba(0,0,0,0.3)] ring-0 transition-transform duration-200 ease-in-out translate-x-0 group-[.active]:translate-x-[22px]"></span></button>
           </div>
-          <div class="calc-section-body">
+          <div class="calc-section-body hidden">
             <div class="calc-slider-row px-5 py-3 border-t border-white/5">
               <div class="calc-slider-head flex justify-between items-center mb-2">
                 <label class="text-sm text-white/70">Поставок в месяц</label>
@@ -328,15 +418,15 @@
         <form id="calc-lead-form">
           <div class="mb-5">
             <label for="calc-name" class="block text-sm font-medium text-white mb-1.5">Ваше имя *</label>
-            <input type="text" id="calc-name" class="w-full bg-white/10 border border-white/[0.25] text-white rounded-xl px-4 py-3 text-sm placeholder-white/40 focus:outline-none focus:border-accent-indigo transition-colors" placeholder="Как к вам обращаться" required>
+            <input type="text" id="calc-name" name="name" class="w-full bg-white/10 border border-white/[0.25] text-white rounded-xl px-4 py-3 text-sm placeholder-white/40 focus:outline-none focus:border-accent-indigo transition-colors" placeholder="Как к вам обращаться" required>
           </div>
           <div class="mb-5">
             <label for="calc-phone" class="block text-sm font-medium text-white mb-1.5">Телефон *</label>
-            <input type="tel" id="calc-phone" class="w-full bg-white/10 border border-white/[0.25] text-white rounded-xl px-4 py-3 text-sm placeholder-white/40 focus:outline-none focus:border-accent-indigo transition-colors" placeholder="+7 (___) ___-__-__" required>
+            <input type="tel" id="calc-phone" name="phone" class="w-full bg-white/10 border border-white/[0.25] text-white rounded-xl px-4 py-3 text-sm placeholder-white/40 focus:outline-none focus:border-accent-indigo transition-colors" placeholder="+7 (___) ___-__-__" required>
           </div>
           <div class="mb-5">
             <label for="calc-product" class="block text-sm font-medium text-white mb-1.5">Что продаёте</label>
-            <textarea id="calc-product" class="w-full bg-white/10 border border-white/[0.25] text-white rounded-xl px-4 py-3 text-sm placeholder-white/40 focus:outline-none focus:border-accent-indigo transition-colors min-h-[100px] resize-y" placeholder="Расскажите о вашем товаре: категория, количество SKU, маркетплейсы..."></textarea>
+            <textarea id="calc-product" name="message" class="w-full bg-white/10 border border-white/[0.25] text-white rounded-xl px-4 py-3 text-sm placeholder-white/40 focus:outline-none focus:border-accent-indigo transition-colors min-h-[100px] resize-y" placeholder="Расскажите о вашем товаре: категория, количество SKU, маркетплейсы..."></textarea>
           </div>
           <button type="submit" class="w-full bg-white text-dark-bg font-heading font-bold px-8 py-3.5 rounded-full text-sm hover:opacity-90 active:scale-95 transition-all duration-200 border-none cursor-pointer">Получить точный расчёт</button>
         </form>

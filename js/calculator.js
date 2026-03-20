@@ -32,14 +32,21 @@ function fmt(n) {
 }
 
 function toggleSection(head) {
-  head.closest('.calc-section').classList.toggle('open');
+  var section = head.closest('.calc-section');
+  var body = section.querySelector('.calc-section-body');
+  section.classList.toggle('open');
+  if (body) body.classList.toggle('hidden', !section.classList.contains('open'));
 }
 
 function toggleService(toggle, key) {
   services[key] = !services[key];
   toggle.classList.toggle('active', services[key]);
   var section = toggle.closest('.calc-section');
-  if (services[key]) section.classList.add('open');
+  var body = section.querySelector('.calc-section-body');
+  if (services[key]) {
+    section.classList.add('open');
+    if (body) body.classList.remove('hidden');
+  }
   updateCalc();
 }
 

@@ -20,7 +20,8 @@
       "Bash(powershell -Command \"Get-Process -Id 4 | Select-Object Name, Id\")",
       "Bash(node -e \"console.log\\(require.resolve\\(''serve''\\)\\)\")",
       "Bash(gh auth:*)",
-      "Bash(where gh:*)"
+      "Bash(where gh:*)",
+      "WebFetch(domain:marker-site.vercel.app)"
     ]
   }
 }

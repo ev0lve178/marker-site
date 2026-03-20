@@ -87,7 +87,10 @@ async function sendToTelegram(formData, pageName) {
     const label = {
       name: '👤 Имя', phone: '📱 Телефон', email: '📧 Email',
       company: '🏢 Компания', message: '💬 Сообщение',
-      brand: '🏢 Бренд', sku: '📦 SKU', marketplace: '🛒 Маркетплейс'
+      brand: '🏢 Бренд', sku: '📦 SKU', 
+      product: '👕 Категория товаров', 
+      marketplace: '🛒 Площадки',
+      volume: '📦 Объем (заказов/мес)'
     }[key] || key;
     lines.push(`${label}: ${value}`);
   }
@@ -129,7 +132,7 @@ function initForms() {
         const successEl = form.parentElement.querySelector('.form-success');
         if (successEl) {
           form.style.display = 'none';
-          successEl.classList.add('show');
+          successEl.classList.add('visible');
         } else {
           if (btn) {
             btn.textContent = 'Заявка отправлена!';
