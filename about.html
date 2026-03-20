@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>О компании Marker — фулфилмент для fashion в Санкт-Петербурге</title>
+  <meta name="description" content="Команда Marker — бутиковый фулфилмент в СПб. Специализация на одежде и обуви для маркетплейсов. История, ценности, инфраструктура и команда.">
+  <meta name="keywords" content="Marker фулфилмент, фулфилмент компания СПб, фулфилмент для fashion бренда, бутиковый фулфилмент Санкт-Петербург, команда Marker">
+  <link rel="canonical" href="https://marker-fulfillment.ru/about.html">
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://marker-fulfillment.ru/about.html">
+  <meta property="og:title" content="О компании Marker — бутиковый фулфилмент для fashion">
+  <meta property="og:description" content="Люди, которые понимают fashion. История, ценности и инфраструктура фулфилмента Marker в СПб.">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:site_name" content="Marker Fulfillment">
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="О компании Marker — фулфилмент для fashion">
+  <meta name="twitter:description" content="Команда, которая понимает fashion. Бутиковый фулфилмент в Санкт-Петербурге.">
+  <!-- Geo -->
+  <meta name="geo.region" content="RU-SPE">
+  <meta name="geo.placename" content="Санкт-Петербург">
+  <!-- JSON-LD: Organization -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Marker Fulfillment",
+    "url": "https://marker-fulfillment.ru",
+    "description": "Бутиковый фулфилмент для fashion-брендов в Санкт-Петербурге",
+    "foundingDate": "2023",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "ул. Складская, д. 6",
+      "addressLocality": "Санкт-Петербург",
+      "addressCountry": "RU"
+    },
+    "numberOfEmployees": {"@type": "QuantitativeValue", "value": "30+"},
+    "knowsAbout": ["Фулфилмент", "Логистика маркетплейсов", "Маркировка Честный знак", "Fashion-логистика"]
+  }
+  </script>
+  <!-- JSON-LD: BreadcrumbList -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {"@type": "ListItem", "position": 1, "name": "Главная", "item": "https://marker-fulfillment.ru/"},
+      {"@type": "ListItem", "position": 2, "name": "О компании", "item": "https://marker-fulfillment.ru/about.html"}
+    ]
+  }
+  </script>
+  <!-- Fonts & Tailwind -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            dark: { bg: '#060e20', card: '#192540', surface: '#0f1a30' },
+            accent: { indigo: '#a3a6ff', purple: '#ac8aff' },
+          },
+          fontFamily: {
+            heading: ['Manrope', 'sans-serif'],
+            body: ['Inter', 'sans-serif'],
+          },
+        },
+      },
+    }
+  </script>
+  <link rel="preload" href="js/main.js" as="script">
+  <link rel="stylesheet" href="css/custom.css">
+</head>
+<body class="bg-dark-bg font-body text-white/80 antialiased">
+
+  <!-- HEADER -->
+  <header class="header fixed top-0 left-0 right-0 z-[1000] bg-dark-card/60 backdrop-blur-md border-b border-white/5 transition-all duration-300">
+    <div class="header-inner max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between h-[72px]">
+      <a href="index.html" class="logo font-heading text-2xl font-extrabold tracking-tight text-white no-underline"><span class="text-accent-indigo">M</span>arker</a>
+      <nav class="nav hidden md:flex items-center gap-8" id="nav">
+        <a href="services.html" class="text-white/60 hover:text-white text-sm font-medium transition-colors duration-200 no-underline">Услуги</a>
+        <a href="calculator.html" class="text-white/60 hover:text-white text-sm font-medium transition-colors duration-200 no-underline">Калькулятор</a>
+        <a href="about.html" class="text-accent-indigo text-sm font-medium transition-colors duration-200 no-underline">О нас</a>
+        <a href="contacts.html" class="text-white/60 hover:text-white text-sm font-medium transition-colors duration-200 no-underline">Контакты</a>
+        <a href="contacts.html#contact-form" class="bg-accent-indigo text-black font-semibold px-6 py-2.5 rounded-full text-sm hover:opacity-90 active:scale-95 transition-all duration-200 no-underline">Оставить заявку</a>
+      </nav>
+      <button class="burger flex md:hidden flex-col gap-1.5 cursor-pointer p-2 bg-transparent border-none z-[1001]" id="burger" aria-label="Меню"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="relative pt-36 pb-16 bg-gradient-to-br from-dark-bg via-dark-surface to-dark-bg text-center overflow-hidden">
+    <div class="absolute w-[500px] h-[500px] bg-[radial-gradient(circle,rgba(163,166,255,0.12)_0%,transparent_70%)] -top-[200px] -right-[100px] rounded-full"></div>
+    <div class="absolute w-[400px] h-[400px] bg-[radial-gradient(circle,rgba(172,138,255,0.08)_0%,transparent_70%)] -bottom-[150px] -left-[100px] rounded-full"></div>
+    <div class="max-w-[850px] mx-auto px-4 sm:px-6 relative z-10">
+      <span class="inline-flex items-center gap-2 bg-accent-indigo/10 text-accent-indigo text-xs font-semibold px-4 py-1.5 rounded-full border border-accent-indigo/20 fade-in">О компании</span>
+      <h1 class="font-heading text-3xl md:text-5xl lg:text-6xl font-extrabold text-white mt-6 mb-4 leading-tight fade-in fade-in-delay-1">Люди, которые <span class="text-accent">понимают</span> fashion</h1>
+      <p class="text-lg text-white/60 max-w-[560px] mx-auto leading-relaxed fade-in fade-in-delay-2">Мы не просто складируем товар — мы заботимся о каждом бренде как о своём</p>
+    </div>
+  </section>
+
+  <!-- ИСТОРИЯ -->
+  <section class="py-24 px-4 sm:px-6 lg:px-12">
+    <div class="max-w-[1200px] mx-auto">
+      <div class="grid grid-cols-1 lg:grid-cols-[1.2fr_0.8fr] gap-12 lg:gap-16 items-center fade-in">
+        <div>
+          <span class="font-heading text-xs font-semibold text-accent-indigo uppercase tracking-[2px] mb-3 block">Наша история</span>
+          <h2 class="font-heading text-2xl md:text-4xl font-bold text-white mb-5 leading-tight">Из любви к порядку и внимания к деталям</h2>
+          <p class="text-white/60 leading-relaxed mb-5">
+            Marker родился из простого наблюдения: крупные фулфилменты не умеют работать с fashion-товарами. Одежда мнётся, размеры путаются, маркировка «Честный знак» вызывает головную боль.
+          </p>
+          <p class="text-white/60 leading-relaxed">
+            Мы собрали команду людей, которые понимают моду, знают требования маркетплейсов и ценят каждый бренд, который приходит к нам. Не пытаемся быть самыми большими — мы самые внимательные.
+          </p>
+          <div class="grid grid-cols-3 gap-4 mt-10">
+            <div class="bg-dark-card/40 border border-white/10 rounded-2xl p-5 text-center backdrop-blur-sm cursor-pointer hover:scale-[1.02] transition-transform duration-300">
+              <div class="font-heading text-2xl font-extrabold bg-gradient-to-r from-accent-indigo to-accent-purple bg-clip-text text-transparent">2023</div>
+              <div class="text-sm text-white/50 mt-1">Год основания</div>
+            </div>
+            <div class="bg-dark-card/40 border border-white/10 rounded-2xl p-5 text-center backdrop-blur-sm cursor-pointer hover:scale-[1.02] transition-transform duration-300">
+              <div class="font-heading text-2xl font-extrabold bg-gradient-to-r from-accent-indigo to-accent-purple bg-clip-text text-transparent">15+</div>
+              <div class="text-sm text-white/50 mt-1">Человек в команде</div>
+            </div>
+            <div class="bg-dark-card/40 border border-white/10 rounded-2xl p-5 text-center backdrop-blur-sm cursor-pointer hover:scale-[1.02] transition-transform duration-300">
+              <div class="font-heading text-2xl font-extrabold bg-gradient-to-r from-accent-indigo to-accent-purple bg-clip-text text-transparent">1500 м²</div>
+              <div class="text-sm text-white/50 mt-1">Площадь склада</div>
+            </div>
+          </div>
+        </div>
+        <div class="bg-gradient-to-br from-accent-indigo/5 to-accent-purple/5 rounded-3xl p-10 border border-white/10 relative">
+          <div class="absolute top-3 left-6 text-7xl font-serif bg-gradient-to-r from-accent-indigo to-accent-purple bg-clip-text text-transparent opacity-30 leading-none">"</div>
+          <blockquote class="text-lg italic leading-relaxed text-white/90 relative z-10">
+            Мы верим, что фулфилмент — это не про коробки, а про людей. Каждый бренд заслуживает партнёра, который чувствует его ценности и относится к товару так же бережно, как сам основатель.
+          </blockquote>
+          <div class="mt-6 flex items-center gap-3">
+            <div class="w-11 h-11 rounded-full bg-accent-indigo/10 text-accent-indigo flex items-center justify-center font-heading font-bold text-sm">АП</div>
+            <div>
+              <div class="font-heading font-bold text-sm text-white">Алексей Петров</div>
+              <div class="text-xs text-accent-indigo">Основатель Marker</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ЦЕННОСТИ -->
+  <section class="py-24 px-4 sm:px-6 lg:px-12 bg-dark-surface/50">
+    <div class="max-w-[1200px] mx-auto">
+      <div class="text-center mb-16 fade-in">
+        <span class="font-heading text-xs font-semibold text-accent-indigo uppercase tracking-[2px] mb-3 block">Ценности</span>
+        <h2 class="font-heading text-2xl md:text-4xl font-bold text-white">Во что мы верим</h2>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-6 lg:gap-8 fade-in">
+        <div class="bg-dark-card/40 border border-white/10 rounded-2xl p-8 text-center shadow-2xl shadow-black/40 hover:scale-[1.02] transition-all duration-300 cursor-pointer backdrop-blur-sm">
+          <div class="w-14 h-14 rounded-full bg-accent-indigo/10 text-accent-indigo flex items-center justify-center mx-auto mb-5">
+            <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          </div>
+          <h3 class="font-heading text-lg font-bold text-white mb-2">Внимание к деталям</h3>
+          <p class="text-sm text-white/50 leading-relaxed">Каждый SKU, каждая этикетка, каждая упаковка — мы не упускаем мелочей</p>
+        </div>
+        <div class="bg-dark-card/40 border border-white/10 rounded-2xl p-8 text-center shadow-2xl shadow-black/40 hover:scale-[1.02] transition-all duration-300 cursor-pointer backdrop-blur-sm">
+          <div class="w-14 h-14 rounded-full bg-accent-purple/10 text-accent-purple flex items-center justify-center mx-auto mb-5">
+            <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 17h.01"/><path d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z"/><path d="M8 17h.01"/><path d="m9 12 2 2 4-4"/></svg>
+          </div>
+          <h3 class="font-heading text-lg font-bold text-white mb-2">Партнёрство</h3>
+          <p class="text-sm text-white/50 leading-relaxed">Мы не подрядчики — мы часть вашей команды. Растём вместе с вами.</p>
+        </div>
+        <div class="bg-dark-card/40 border border-white/10 rounded-2xl p-8 text-center shadow-2xl shadow-black/40 hover:scale-[1.02] transition-all duration-300 cursor-pointer backdrop-blur-sm">
+          <div class="w-14 h-14 rounded-full bg-accent-indigo/10 text-accent-indigo flex items-center justify-center mx-auto mb-5">
+            <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"/></svg>
+          </div>
+          <h3 class="font-heading text-lg font-bold text-white mb-2">Гибкость</h3>
+          <p class="text-sm text-white/50 leading-relaxed">Подстраиваемся под ваши процессы, а не заставляем подстраиваться под наши</p>
+        </div>
+        <div class="bg-dark-card/40 border border-white/10 rounded-2xl p-8 text-center shadow-2xl shadow-black/40 hover:scale-[1.02] transition-all duration-300 cursor-pointer backdrop-blur-sm">
+          <div class="w-14 h-14 rounded-full bg-accent-purple/10 text-accent-purple flex items-center justify-center mx-auto mb-5">
+            <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12l4 6-10 13L2 9Z"/><path d="M11 3 8 9l4 13 4-13-3-6"/><path d="M2 9h20"/></svg>
+          </div>
+          <h3 class="font-heading text-lg font-bold text-white mb-2">Честность</h3>
+          <p class="text-sm text-white/50 leading-relaxed">Прозрачные цены, реальные сроки, открытая отчётность. Без скрытых условий.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- КОМАНДА -->
+  <section class="py-24 px-4 sm:px-6 lg:px-12">
+    <div class="max-w-[1200px] mx-auto">
+      <div class="text-center mb-16 fade-in">
+        <span class="font-heading text-xs font-semibold text-accent-indigo uppercase tracking-[2px] mb-3 block">Команда</span>
+        <h2 class="font-heading text-2xl md:text-4xl font-bold text-white">Люди за брендом</h2>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 lg:gap-10 fade-in">
+        <div class="bg-dark-card/40 border border-white/10 rounded-2xl p-10 text-center shadow-2xl shadow-black/40 hover:scale-[1.02] transition-transform duration-300 cursor-pointer backdrop-blur-sm">
+          <div class="w-28 h-28 rounded-full bg-accent-indigo/10 text-accent-indigo flex items-center justify-center mx-auto mb-6 font-heading text-3xl font-bold">АП</div>
+          <h3 class="font-heading text-lg font-bold text-white mb-1">Алексей Петров</h3>
+          <div class="text-sm text-accent-indigo font-semibold mb-3">Основатель</div>
+          <p class="text-sm text-white/50 leading-relaxed">10 лет в e-commerce логистике. Создал Marker, чтобы fashion-бренды получали сервис, которого заслуживают.</p>
+        </div>
+        <div class="bg-dark-card/40 border border-white/10 rounded-2xl p-10 text-center shadow-2xl shadow-black/40 hover:scale-[1.02] transition-transform duration-300 cursor-pointer backdrop-blur-sm">
+          <div class="w-28 h-28 rounded-full bg-accent-purple/10 text-accent-purple flex items-center justify-center mx-auto mb-6 font-heading text-3xl font-bold">ЕС</div>
+          <h3 class="font-heading text-lg font-bold text-white mb-1">Елена Смирнова</h3>
+          <div class="text-sm text-accent-purple font-semibold mb-3">Руководитель склада</div>
+          <p class="text-sm text-white/50 leading-relaxed">Эксперт по складской логистике. Выстроила процессы так, чтобы ни одна вещь не осталась без внимания.</p>
+        </div>
+        <div class="bg-dark-card/40 border border-white/10 rounded-2xl p-10 text-center shadow-2xl shadow-black/40 hover:scale-[1.02] transition-transform duration-300 cursor-pointer backdrop-blur-sm">
+          <div class="w-28 h-28 rounded-full bg-accent-indigo/10 text-accent-indigo flex items-center justify-center mx-auto mb-6 font-heading text-3xl font-bold">МВ</div>
+          <h3 class="font-heading text-lg font-bold text-white mb-1">Михаил Волков</h3>
+          <div class="text-sm text-accent-indigo font-semibold mb-3">Менеджер по работе с клиентами</div>
+          <p class="text-sm text-white/50 leading-relaxed">Ваш первый контакт в Marker. Разберётся в задаче и подберёт оптимальное решение.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ИНФРАСТРУКТУРА -->
+  <section class="py-24 px-4 sm:px-6 lg:px-12 bg-dark-surface/50">
+    <div class="max-w-[1200px] mx-auto">
+      <div class="text-center mb-16 fade-in">
+        <span class="font-heading text-xs font-semibold text-accent-indigo uppercase tracking-[2px] mb-3 block">Инфраструктура</span>
+        <h2 class="font-heading text-2xl md:text-4xl font-bold text-white">Наш склад</h2>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6 lg:gap-8 fade-in">
+        <div class="bg-dark-card/40 border border-white/10 rounded-2xl p-7 text-center shadow-2xl shadow-black/40 hover:scale-[1.02] transition-all duration-300 cursor-pointer backdrop-blur-sm">
+          <div class="w-12 h-12 rounded-xl bg-accent-indigo/10 flex items-center justify-center mx-auto mb-4">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#a3a6ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 20a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8l-7 5V8l-7 5V4a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z"/><path d="M17 18h1"/><path d="M12 18h1"/><path d="M7 18h1"/></svg>
+          </div>
+          <h4 class="font-heading text-sm font-bold text-white mb-2">1 500 м² площади</h4>
+          <p class="text-xs text-white/50">Зоны хранения, упаковки, маркировки и отгрузки</p>
+        </div>
+        <div class="bg-dark-card/40 border border-white/10 rounded-2xl p-7 text-center shadow-2xl shadow-black/40 hover:scale-[1.02] transition-all duration-300 cursor-pointer backdrop-blur-sm">
+          <div class="w-12 h-12 rounded-xl bg-accent-indigo/10 flex items-center justify-center mx-auto mb-4">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#a3a6ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4v10.54a4 4 0 1 1-4 0V4a2 2 0 0 1 4 0Z"/></svg>
+          </div>
+          <h4 class="font-heading text-sm font-bold text-white mb-2">Климат-контроль</h4>
+          <p class="text-xs text-white/50">Постоянная температура +18°C и влажность 45-55%</p>
+        </div>
+        <div class="bg-dark-card/40 border border-white/10 rounded-2xl p-7 text-center shadow-2xl shadow-black/40 hover:scale-[1.02] transition-all duration-300 cursor-pointer backdrop-blur-sm">
+          <div class="w-12 h-12 rounded-xl bg-accent-indigo/10 flex items-center justify-center mx-auto mb-4">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#a3a6ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/></svg>
+          </div>
+          <h4 class="font-heading text-sm font-bold text-white mb-2">Видеонаблюдение</h4>
+          <p class="text-xs text-white/50">Камеры во всех зонах, запись 24/7</p>
+        </div>
+        <div class="bg-dark-card/40 border border-white/10 rounded-2xl p-7 text-center shadow-2xl shadow-black/40 hover:scale-[1.02] transition-all duration-300 cursor-pointer backdrop-blur-sm">
+          <div class="w-12 h-12 rounded-xl bg-accent-purple/10 flex items-center justify-center mx-auto mb-4">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#ac8aff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.38 3.46 16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23z"/></svg>
+          </div>
+          <h4 class="font-heading text-sm font-bold text-white mb-2">Вешала для одежды</h4>
+          <p class="text-xs text-white/50">Специальные рейлы для хранения одежды без складок</p>
+        </div>
+        <div class="bg-dark-card/40 border border-white/10 rounded-2xl p-7 text-center shadow-2xl shadow-black/40 hover:scale-[1.02] transition-all duration-300 cursor-pointer backdrop-blur-sm">
+          <div class="w-12 h-12 rounded-xl bg-accent-purple/10 flex items-center justify-center mx-auto mb-4">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#ac8aff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/></svg>
+          </div>
+          <h4 class="font-heading text-sm font-bold text-white mb-2">WMS-система</h4>
+          <p class="text-xs text-white/50">Собственная система управления складом</p>
+        </div>
+        <div class="bg-dark-card/40 border border-white/10 rounded-2xl p-7 text-center shadow-2xl shadow-black/40 hover:scale-[1.02] transition-all duration-300 cursor-pointer backdrop-blur-sm">
+          <div class="w-12 h-12 rounded-xl bg-accent-indigo/10 flex items-center justify-center mx-auto mb-4">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#a3a6ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z"/><circle cx="7.5" cy="7.5" r=".5" fill="currentColor"/></svg>
+          </div>
+          <h4 class="font-heading text-sm font-bold text-white mb-2">Зона маркировки</h4>
+          <p class="text-xs text-white/50">Оборудование для маркировки «Честный знак»</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="py-24 px-4 sm:px-6 lg:px-12 bg-gradient-to-br from-accent-indigo/10 via-dark-bg to-accent-purple/10 text-center relative overflow-hidden">
+    <div class="absolute w-[400px] h-[400px] bg-[radial-gradient(circle,rgba(163,166,255,0.15)_0%,transparent_70%)] -top-[100px] -right-[50px] rounded-full"></div>
+    <div class="absolute w-[350px] h-[350px] bg-[radial-gradient(circle,rgba(172,138,255,0.1)_0%,transparent_70%)] -bottom-[100px] -left-[50px] rounded-full"></div>
+    <div class="max-w-[850px] mx-auto relative z-10">
+      <h2 class="font-heading text-2xl md:text-4xl font-bold text-white mb-3 fade-in">Хотите увидеть склад своими глазами?</h2>
+      <p class="text-lg text-white/60 mb-10 fade-in fade-in-delay-1">Приезжайте на экскурсию — покажем, как работаем</p>
+      <div class="fade-in fade-in-delay-2">
+        <a href="contacts.html" class="inline-flex items-center bg-white text-dark-bg font-heading font-bold px-8 py-3.5 rounded-full text-base hover:opacity-90 active:scale-95 transition-all duration-200 no-underline shadow-lg shadow-black/30">Записаться на экскурсию →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- GRADIENT STRIPE -->
+  <div class="gradient-stripe"></div>
+
+  <!-- FOOTER -->
+  <footer class="bg-dark-bg border-t border-white/5 pt-16 pb-8 px-4 sm:px-6 lg:px-12">
+    <div class="max-w-[1200px] mx-auto">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-[1.5fr_1fr_1fr_1.3fr] gap-10 mb-12">
+        <div>
+          <div class="font-heading text-2xl font-extrabold text-white mb-3"><span class="text-accent-indigo">M</span>arker</div>
+          <p class="text-sm text-white/40 italic">You made. We mark.</p>
+        </div>
+        <div>
+          <h4 class="text-white font-heading text-sm font-bold uppercase tracking-wider mb-5">Навигация</h4>
+          <ul class="space-y-2.5">
+            <li><a href="services.html" class="text-sm text-white/50 hover:text-accent-indigo transition-colors duration-200 no-underline">Услуги</a></li>
+            <li><a href="calculator.html" class="text-sm text-white/50 hover:text-accent-indigo transition-colors duration-200 no-underline">Калькулятор</a></li>
+            <li><a href="about.html" class="text-sm text-white/50 hover:text-accent-indigo transition-colors duration-200 no-underline">О нас</a></li>
+            <li><a href="contacts.html" class="text-sm text-white/50 hover:text-accent-indigo transition-colors duration-200 no-underline">Контакты</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-white font-heading text-sm font-bold uppercase tracking-wider mb-5">Услуги</h4>
+          <ul class="space-y-2.5">
+            <li><a href="services.html#storage" class="text-sm text-white/50 hover:text-accent-indigo transition-colors duration-200 no-underline">Хранение</a></li>
+            <li><a href="services.html#packaging" class="text-sm text-white/50 hover:text-accent-indigo transition-colors duration-200 no-underline">Упаковка</a></li>
+            <li><a href="services.html#returns" class="text-sm text-white/50 hover:text-accent-indigo transition-colors duration-200 no-underline">Возвраты</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-white font-heading text-sm font-bold uppercase tracking-wider mb-5">Контакты</h4>
+          <div class="flex items-center gap-3 mb-3.5 text-sm text-white/50">
+            <span class="w-8 h-8 rounded-lg bg-accent-indigo/10 flex items-center justify-center shrink-0"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#a3a6ff" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+            +7 (495) 123-45-67
+          </div>
+          <div class="flex items-center gap-3 mb-3.5 text-sm text-white/50">
+            <span class="w-8 h-8 rounded-lg bg-accent-indigo/10 flex items-center justify-center shrink-0"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#a3a6ff" stroke-width="2"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></span>
+            info@marker.ru
+          </div>
+          <div class="flex items-center gap-3 mb-3.5 text-sm text-white/50">
+            <span class="w-8 h-8 rounded-lg bg-accent-indigo/10 flex items-center justify-center shrink-0"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#a3a6ff" stroke-width="2"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg></span>
+            @marker_fulfillment
+          </div>
+          <div class="flex items-center gap-3 text-sm text-white/50">
+            <span class="w-8 h-8 rounded-lg bg-accent-indigo/10 flex items-center justify-center shrink-0"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#a3a6ff" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></span>
+            г. Санкт-Петербург, ул. Складская д.6
+          </div>
+        </div>
+      </div>
+      <div class="border-t border-white/5 pt-6 flex flex-col md:flex-row justify-between items-center gap-3 text-xs text-white/30">
+        <span>© 2026 ООО «Маркер». Все права защищены.</span>
+        <a href="#" class="text-white/30 hover:text-accent-indigo transition-colors duration-200 no-underline">Политика конфиденциальности</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

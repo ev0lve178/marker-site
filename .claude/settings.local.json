@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(powershell.exe -File \"C:/Users/black/OneDrive/Документы/Claude/server.ps1\")",
+      "Bash(powershell.exe -ExecutionPolicy Bypass -File \"C:/Users/black/OneDrive/Документы/Claude/server.ps1\")",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:8081/)",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(npm install:*)",
+      "Bash(uipro init:*)",
+      "Bash(python3 .claude/skills/ui-ux-pro-max/scripts/search.py \"marketing agency service professional modern\" --design-system -p \"Marker\")",
+      "Bash(python .claude/skills/ui-ux-pro-max/scripts/search.py \"marketing agency service professional modern\" --design-system -p \"Marker\")",
+      "Bash(python .claude/skills/ui-ux-pro-max/scripts/search.py \"fulfillment logistics warehouse B2B professional\" --design-system -p \"Marker Fulfillment\")",
+      "Bash(python .claude/skills/ui-ux-pro-max/scripts/search.py \"animation accessibility interaction\" --domain ux)",
+      "Bash(netstat -ano)",
+      "Bash(findstr :8081)",
+      "WebSearch",
+      "Bash(findstr LISTENING)",
+      "Bash(tasklist /FI 'PID eq 4')",
+      "Bash(cmd //c \"tasklist /FI \"\"PID eq 4\"\"\")",
+      "Bash(powershell -Command \"Get-Process -Id 4 | Select-Object Name, Id\")",
+      "Bash(node -e \"console.log\\(require.resolve\\(''serve''\\)\\)\")",
+      "Bash(gh auth:*)",
+      "Bash(where gh:*)"
+    ]
+  }
+}

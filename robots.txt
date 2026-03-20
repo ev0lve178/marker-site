@@ -1,0 +1,17 @@
+User-agent: *
+Allow: /
+Disallow: /css/
+Disallow: /js/
+
+# Sitemaps
+Sitemap: https://marker-fulfillment.ru/sitemap.xml
+
+# Yandex specific
+User-agent: Yandex
+Allow: /
+Host: marker-fulfillment.ru
+Crawl-delay: 1
+
+# Googlebot
+User-agent: Googlebot
+Allow: /
